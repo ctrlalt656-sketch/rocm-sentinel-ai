@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rocm-sentinel-ai"
+version = "0.1.0"
+description = "High-Throughput Deep Learning Cybersecurity Threat Detection Engine Accelerated by AMD ROCm and PyTorch HIP"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "ctrlalt656-sketch"}
+]
+keywords = ["amd-rocm", "cybersecurity", "deep-learning", "pytorch", "threat-intelligence", "hip-acceleration"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Information Technology",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Programming Language :: Python :: 3",
+]
+dependencies = [
+    "torch>=2.0.0",
+    "fastapi>=0.100.0",
+    "uvicorn>=0.22.0",
+    "pydantic>=2.0.0",
+    "numpy>=1.24.0",
+]
+
+[project.scripts]
+rocm-sentinel = "rocm_sentinel.cli:main"
